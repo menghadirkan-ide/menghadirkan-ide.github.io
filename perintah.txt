@@ -1,0 +1,10 @@
+Error di Github Action:
+1s
+Run actions/setup-node@v4
+Found in cache @ /opt/hostedtoolcache/node/22.22.2/x64
+Environment details
+/home/runner/setup-pnpm/node_modules/.bin/pnpm store path --silent
+ ERROR  packages field missing or empty
+For help, run: pnpm help store
+Error:  ERROR  packages field missing or empty
+For help, run: pnpm help store
